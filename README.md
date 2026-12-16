@@ -124,7 +124,3 @@ Exemple de corps de requête pour la création :
 ```
 
 Tous les champs sont obligatoires à la création. À la modification, chaque champ est facultatif mais ne peut pas être vide.
-
-## Auteur
-
-Leila El Tousy, EST Béni Mellal, Bachelor 2IADS.
