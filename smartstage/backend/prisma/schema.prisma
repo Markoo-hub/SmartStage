@@ -1,0 +1,22 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+// Base MySQL "smartstage" (XAMPP : utilisateur root, sans mot de passe).
+// Si ton MySQL a un mot de passe : mysql://root:MOTDEPASSE@localhost:3306/smartstage
+datasource db {
+  provider = "mysql"
+  url      = "mysql://root:@localhost:3306/smartstage"
+}
+
+model Stage {
+  id          Int    @id @default(autoincrement())
+  titre       String @db.VarChar(150)
+  entreprise  String @db.VarChar(100)
+  ville       String @db.VarChar(100)
+  domaine     String @db.VarChar(100)
+  duree       String @db.VarChar(50)
+  description String @db.Text
+
+  @@map("stages")
+}
